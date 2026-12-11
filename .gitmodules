@@ -11,7 +11,7 @@
 [submodule "ABC-Strategie-GitHub/abc_x_reitano"]
 	path = ABC-Strategie-GitHub/abc_x_reitano
 	url = git@github.com:ABC-Strategie-GitHub/abc_x_reitano.git
-	branch = mig-18.0
+	branch = 18.0-abc_pos_kitchen_floor
 [submodule "ABC-Strategie/OM_base_l10n-italy"]
 	path = ABC-Strategie/OM_base_l10n-italy
 	url = git@github.com:ABC-Strategie/OM_base_l10n-italy.git
